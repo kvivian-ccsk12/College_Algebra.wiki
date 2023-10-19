@@ -4,8 +4,8 @@ Welcome to the College_Algebra wiki! Here we will lay out the short and sweet ve
 # Table of Contents
 ## Unit 1: Linear Equations and Functions
 - [1.1 Relations and Functions](https://github.com/kvivian-ccsk12/College_Algebra/wiki/1.1-Relations-and-Functions)
-- 1.2 Composition of Functions
-- 1.3 Graphing Linear Equations
+- [1.2 Composition of Functions](https://github.com/kvivian-ccsk12/College_Algebra/wiki/1.2-Composition-of-Functions)
+- [1.3 Graphing Linear Equations](https://github.com/kvivian-ccsk12/College_Algebra/wiki/1.3-Graphing-Linear-Equations)
 - 1.4 Writing Linear Equations
 - 1.5 Modeling Real- World Data
 - 1.5 Graphing Linear Inequalities
