@@ -1,9 +1,10 @@
 # Introduction
 Welcome to the College_Algebra wiki! Here we will lay out the short and sweet version of the course; the bare essentials of what you need to know.
 
+
+# Table of Contents
 <details>
-<summary># Table of Contents</summary>
-## Unit 1: Linear Equations and Functions
+<summary><h2>Unit 1: Linear Equations and Functions</h2></summary>
 - [1.1 Relations and Functions](https://github.com/kvivian-ccsk12/College_Algebra/wiki/1.1-Relations-and-Functions)
 - [1.2 Composition of Functions](https://github.com/kvivian-ccsk12/College_Algebra/wiki/1.2-Composition-of-Functions)
 - [1.3 Graphing Linear Equations](https://github.com/kvivian-ccsk12/College_Algebra/wiki/1.3-Graphing-Linear-Equations)
