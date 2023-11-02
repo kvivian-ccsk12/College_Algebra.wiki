@@ -34,7 +34,7 @@ Welcome to the College_Algebra wiki! Here we will lay out the short and sweet ve
   - 3.1 Polynomial Functions
   - 3.2 Quadratic Equations
   - 3.3 Synthetic Division
-  - 3.4 Remainder and Factor Theorem
+  - [3.4 Remainder and Factor Theorem](https://github.com/kvivian-ccsk12/College_Algebra/wiki/3.4-Remainder-and-Factor-Theorem)
   - 3.5 Modeling Real-World Data with Polynomials
 
 </details>
